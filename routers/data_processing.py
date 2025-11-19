@@ -1,7 +1,7 @@
 from fastapi import APIRouter, HTTPException, Depends, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
-from models import CleaningOptions, ModelConfig, ModelProcessResponse, ElectoralDataStats
-from database import get_supabase
+from BackendONPE.models import CleaningOptions, ModelConfig, ModelProcessResponse, ElectoralDataStats
+from BackendONPE.database import get_supabase
 from supabase import Client
 import pandas as pd
 import numpy as np

@@ -1,7 +1,7 @@
 from fastapi import APIRouter, HTTPException, Depends, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
-from models import UserSignUp, UserSignIn, AuthResponse, UserResponse
-from database import get_supabase_anon, get_supabase
+from BackendONPE.models import UserSignUp, UserSignIn, AuthResponse, UserResponse
+from BackendONPE.database import get_supabase_anon, get_supabase
 from supabase import Client
 from typing import Optional
 

@@ -1,6 +1,6 @@
 from fastapi import APIRouter, HTTPException, Depends, status
-from models import CandidateCreate, CandidateResponse
-from database import get_supabase
+from BackendONPE.models import CandidateCreate, CandidateResponse
+from BackendONPE.database import get_supabase
 from supabase import Client
 from typing import List
 

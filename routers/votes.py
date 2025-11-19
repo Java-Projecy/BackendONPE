@@ -1,7 +1,7 @@
 from fastapi import APIRouter, HTTPException, Depends, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
-from models import VoteCreate, VoteResponse, VoteCheck
-from database import get_supabase, get_supabase_anon
+from BackendONPE.models import VoteCreate, VoteResponse, VoteCheck
+from BackendONPE.database import get_supabase, get_supabase_anon
 from supabase import Client
 from typing import List, Optional
 

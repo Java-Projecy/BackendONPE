@@ -3,7 +3,7 @@ Script de prueba de conexión con Supabase
 Ejecutar: python test_connection.py
 """
 
-from database import get_supabase
+from BackendONPE.database import get_supabase
 from tabulate import tabulate
 
 def test_connection():

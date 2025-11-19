@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from config import settings
+from BackendONPE.config import settings
 from routers import auth, candidates, votes, data_processing
 
 app = FastAPI(
