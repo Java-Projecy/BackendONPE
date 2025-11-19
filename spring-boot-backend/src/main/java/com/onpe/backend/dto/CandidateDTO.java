@@ -1,9 +1,8 @@
 package com.onpe.backend.dto;
 
-import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-
+import lombok.AllArgsConstructor;
 import jakarta.validation.constraints.NotBlank;
 import java.time.LocalDateTime;
 import java.util.List;
@@ -25,9 +24,7 @@ public class CandidateDTO {
         private List<String> proposals;
     }
 
-    @Data
-    @NoArgsConstructor
-    @AllArgsConstructor
+    // NO PONGAS NINGUNA ANOTACIÓN AQUÍ
     public static class CandidateCreate extends CandidateBase {
     }
 
